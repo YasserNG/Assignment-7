@@ -1,0 +1,464 @@
+:root {
+    --main-color: #e55c00;
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFF9EC;
+    color: #101828;
+    box-sizing: border-box;
+}
+
+/* --------------------- navbar --------------------- */
+
+.navbar {
+    border-bottom: 1px solid #FCFCFC;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    padding-inline: 50px;
+}
+
+.navbar .container {
+    padding-block: 5px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #FF6201, #FC392F 80%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.navbar-brand p {
+    font-size: 14px;
+    color: #6a7282;
+    margin: 0;
+}
+
+.nav-icons {
+    color: #485262;
+    font-size: 20px;
+}
+
+.nav-icons img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #FDB769;
+}
+
+.navbar-toggler {
+    border: none;
+    font-size: 24px;
+    color: #485262;
+    transition: color 0.3s;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.nav-icons>div {
+    transition: color 0.1s;
+}
+
+.nav-icons>div:hover,
+.navbar-toggler:hover {
+    color: #F54900;
+    cursor: pointer;
+}
+
+/* --------------------- recipe --------------------- */
+
+#recipe {
+    min-height: calc(100vh - 80px);
+    padding-block: 32px;
+}
+
+.recipe-card {
+    background-color: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-image {
+    position: relative;
+    height: 750px;
+}
+
+.recipe-photo {
+    object-fit: cover;
+    object-position: center;
+}
+
+.recipe-rating {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 50px;
+}
+
+.recipe-rating i {
+    color: #FDC700;
+}
+
+.recipe-rating .rating-value {
+    font-weight: 600;
+}
+
+.recipe-rating .reviews {
+    font-size: 14px;
+    color: #6a7282;
+}
+
+.recipe-stats {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.recipe-stats i {
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.recipe-stats p {
+    font-size: 14px;
+    color: #6a7282;
+    margin-bottom: 2px;
+}
+
+.recipe-stats span {
+    font-weight: 700;
+}
+
+.prep-icon {
+    color: #FF6900;
+}
+
+.cook-icon {
+    color: #FB2C36;
+}
+
+.servings-icon {
+    color: #2B7FFF;
+}
+
+.recipe-content {
+    height: 750px;
+    padding: 40px;
+    overflow-y: scroll;
+}
+
+.recipe-badges span {
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.difficulty {
+    background-color: #DBFCE7;
+    color: #008236;
+}
+
+.cuisine {
+    background-color: #DBEAFE;
+    color: #1447e6;
+}
+
+.recipe-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.recipe-heading p {
+    font-size: 18px;
+    color: #4a5565;
+    margin: 0;
+}
+
+.recipe-actions .btn {
+    width: 48px;
+    height: 48px;
+    background-color: #FFEDD4;
+    color: #F54900;
+    border-radius: 12px;
+}
+
+.recipe-actions .btn:active {
+    color: #F54900;
+    background-color: #FDD4A6;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+.recipe-actions .btn:hover {
+    background-color: #FDD4A6;
+}
+
+/* ---------------- prep warning ---------------- */
+
+.prep-warning {
+    background-color: #FEF2F2;
+    border-left: 4px solid #FB2C36;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.prep-warning i {
+    color: #FB2C36;
+    font-size: 20px;
+}
+
+.prep-warning h6 {
+    color: #9f0712;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.prep-warning p {
+    color: #e7000b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* ---------------- nav n tabs ---------------- */
+
+.recipe-tabs {
+    padding-bottom: 16px;
+}
+
+.recipe-tabs .nav-link {
+    color: #6A7282;
+    font-weight: 600;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 12px 8px;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.recipe-tabs .nav-link.active {
+    color: #F54900;
+    border-bottom-color: #F54900;
+}
+
+.recipe-tabs .nav-link:hover:not(.active) {
+    color: #364153;
+    border-bottom: 2px solid transparent;
+}
+
+.recipe-tab-content {
+    height: 350px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.recipe-tabs .nav-item {
+    flex: 1;
+    min-width: 0;
+    /* lets tabs shrink even if text inside is longer */
+}
+
+/* ---------- ingredients ---------- */
+
+.ingredients-list {
+    background-color: #FFFAEC;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.ingredients-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    color: #364152;
+}
+
+.ingredients-list li span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background-color: #FF6800;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+/* ---------- instructions ---------- */
+
+.instructions-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+    color: #364152;
+}
+
+.instructions-list li span {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FF6800;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 16px;
+}
+
+.instructions-list p {
+    margin: 0;
+    padding-top: 10px;
+    line-height: 24px;
+}
+
+/* ---------- nutrition ---------- */
+
+.nutrition-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F9FAFB;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.nutrition-item span {
+    color: #364153;
+    font-weight: 500;
+}
+
+.nutrition-item strong {
+    font-size: 20px;
+    font-weight: 700;
+    color: #101828;
+}
+
+.nutrition-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.calories-icon {
+    background-color: #FFEDD5;
+    color: #F54900;
+}
+
+.protein-icon {
+    background-color: #DAEAFE;
+    color: #145DFC;
+}
+
+.carbs-icon {
+    background-color: #FFF9C2;
+    color: #D08700;
+}
+
+.fat-icon {
+    background-color: #FFE1E2;
+    color: #E7000B;
+}
+
+.fiber-icon {
+    background-color: #DBFCE7;
+    color: #00A63E;
+}
+
+.sodium-icon {
+    background-color: #FDE6F4;
+    color: #E50076;
+}
+
+/* ---------- chef's tips ---------- */
+
+.tips-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #FFFBEA;
+    border-left: 4px solid #FFBA00;
+    border-radius: 12px;
+    padding: 20px 16px;
+    margin-bottom: 12px;
+    color: #364153;
+}
+
+.tips-list i {
+    font-size: 20px;
+    color: #E17200;
+}
+
+/* ------------ btn ------------ */
+
+.another-recipe {
+    background: linear-gradient(to right, #ff6a00ec, #FB2C36);
+    color: white;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.another-recipe i {
+    font-size: 14px;
+}
+
+.another-recipe.btn:active {
+    color: white;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+.another-recipe:hover {
+    background: linear-gradient(to right, #F54900, #E7000B);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ---------------- scroll bars ---------------- */
+
+.recipe-content,
+.recipe-tab-content {
+    scrollbar-width: thin;
+    scrollbar-color: #FFDBD2 transparent;
+}
